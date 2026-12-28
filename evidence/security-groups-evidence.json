@@ -1,0 +1,172 @@
+{
+    "SecurityGroups": [
+        {
+            "GroupId": "sg-09e644a4a45bb0a97",
+            "IpPermissionsEgress": [],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "week5-secure-app-database-sg"
+                }
+            ],
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:421498061926:security-group/sg-09e644a4a45bb0a97",
+            "OwnerId": "421498061926",
+            "GroupName": "week5-secure-app-database-sg",
+            "Description": "Allow MySQL only from application servers",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 3306,
+                    "ToPort": 3306,
+                    "UserIdGroupPairs": [
+                        {
+                            "Description": "MySQL from application servers",
+                            "UserId": "421498061926",
+                            "GroupId": "sg-0f7b146448ca58871"
+                        }
+                    ],
+                    "IpRanges": [],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        },
+        {
+            "GroupId": "sg-08d0e4f9dee246a7f",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "week5-secure-app-alb-sg"
+                }
+            ],
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:421498061926:security-group/sg-08d0e4f9dee246a7f",
+            "OwnerId": "421498061926",
+            "GroupName": "week5-secure-app-alb-sg",
+            "Description": "Allow web traffic to the load balancer",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 80,
+                    "ToPort": 80,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "Description": "HTTP",
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                },
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 443,
+                    "ToPort": 443,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "Description": "HTTPS",
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        },
+        {
+            "GroupId": "sg-0d2469163882bcb78",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:421498061926:security-group/sg-0d2469163882bcb78",
+            "OwnerId": "421498061926",
+            "GroupName": "default",
+            "Description": "default VPC security group",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [
+                        {
+                            "UserId": "421498061926",
+                            "GroupId": "sg-0d2469163882bcb78"
+                        }
+                    ],
+                    "IpRanges": [],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        },
+        {
+            "GroupId": "sg-0f7b146448ca58871",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "week5-secure-app-app-sg"
+                }
+            ],
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:421498061926:security-group/sg-0f7b146448ca58871",
+            "OwnerId": "421498061926",
+            "GroupName": "week5-secure-app-app-sg",
+            "Description": "Allow application traffic only from ALB",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 80,
+                    "ToPort": 80,
+                    "UserIdGroupPairs": [
+                        {
+                            "Description": "Application HTTP from ALB",
+                            "UserId": "421498061926",
+                            "GroupId": "sg-08d0e4f9dee246a7f"
+                        }
+                    ],
+                    "IpRanges": [],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "Vpcs": [
+        {
+            "OwnerId": "421498061926",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-031b8668d4291851d",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "week5-secure-app"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "Week5"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0a3b09af201c6efe4"
+        }
+    ]
+}

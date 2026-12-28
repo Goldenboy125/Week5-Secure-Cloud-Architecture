@@ -1,0 +1,24 @@
+{
+    "InternetGateways": [
+        {
+            "Attachments": [
+                {
+                    "State": "available",
+                    "VpcId": "vpc-0d5c0eb481410444e"
+                }
+            ],
+            "InternetGatewayId": "igw-01af58c4b8f8aa465",
+            "OwnerId": "421498061926",
+            "Tags": [
+                {
+                    "Key": "Environment",
+                    "Value": "Week5"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "week5-secure-app-igw"
+                }
+            ]
+        }
+    ]
+}

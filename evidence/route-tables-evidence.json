@@ -1,0 +1,159 @@
+{
+    "RouteTables": [
+        {
+            "Associations": [
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-0ec3340b525fc36bf",
+                    "RouteTableId": "rtb-00d9e74c12ff91bb7",
+                    "SubnetId": "subnet-0bdc46a7fdf823b3a",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                },
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-0bbc6a4ae3d69750b",
+                    "RouteTableId": "rtb-00d9e74c12ff91bb7",
+                    "SubnetId": "subnet-037d00264983d230a",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "PropagatingVgws": [],
+            "RouteTableId": "rtb-00d9e74c12ff91bb7",
+            "Routes": [
+                {
+                    "DestinationCidrBlock": "10.0.0.0/16",
+                    "GatewayId": "local",
+                    "Origin": "CreateRouteTable",
+                    "State": "active"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "week5-secure-app-private-app-rt"
+                }
+            ],
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "OwnerId": "421498061926"
+        },
+        {
+            "Associations": [
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-05c538574952504c5",
+                    "RouteTableId": "rtb-09bd93c5535fe98e8",
+                    "SubnetId": "subnet-0a2e9c3f6815e4278",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                },
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-05750a4e853c9ae0a",
+                    "RouteTableId": "rtb-09bd93c5535fe98e8",
+                    "SubnetId": "subnet-0b532ba5979ba12c0",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "PropagatingVgws": [],
+            "RouteTableId": "rtb-09bd93c5535fe98e8",
+            "Routes": [
+                {
+                    "DestinationCidrBlock": "10.0.0.0/16",
+                    "GatewayId": "local",
+                    "Origin": "CreateRouteTable",
+                    "State": "active"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "week5-secure-app-private-db-rt"
+                }
+            ],
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "OwnerId": "421498061926"
+        },
+        {
+            "Associations": [
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-0dbdedfffae6d9bb3",
+                    "RouteTableId": "rtb-04f56984e896bb42a",
+                    "SubnetId": "subnet-0c482194bf504ddc4",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                },
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-05445f8a9b8073b39",
+                    "RouteTableId": "rtb-04f56984e896bb42a",
+                    "SubnetId": "subnet-00eb985d1e3577f07",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "PropagatingVgws": [],
+            "RouteTableId": "rtb-04f56984e896bb42a",
+            "Routes": [
+                {
+                    "DestinationCidrBlock": "10.0.0.0/16",
+                    "GatewayId": "local",
+                    "Origin": "CreateRouteTable",
+                    "State": "active"
+                },
+                {
+                    "DestinationCidrBlock": "0.0.0.0/0",
+                    "GatewayId": "igw-01af58c4b8f8aa465",
+                    "Origin": "CreateRoute",
+                    "State": "active"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Environment",
+                    "Value": "Week5"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "week5-secure-app-public-rt"
+                }
+            ],
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "OwnerId": "421498061926"
+        },
+        {
+            "Associations": [
+                {
+                    "Main": true,
+                    "RouteTableAssociationId": "rtbassoc-0d403640ff4d87ead",
+                    "RouteTableId": "rtb-0903e6890f34370cf",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "PropagatingVgws": [],
+            "RouteTableId": "rtb-0903e6890f34370cf",
+            "Routes": [
+                {
+                    "DestinationCidrBlock": "10.0.0.0/16",
+                    "GatewayId": "local",
+                    "Origin": "CreateRouteTable",
+                    "State": "active"
+                }
+            ],
+            "Tags": [],
+            "VpcId": "vpc-0d5c0eb481410444e",
+            "OwnerId": "421498061926"
+        }
+    ]
+}
